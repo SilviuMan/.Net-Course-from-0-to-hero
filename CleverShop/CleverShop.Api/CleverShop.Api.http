@@ -1,0 +1,9 @@
+@CleverShop_Api_HostAddress = http://localhost:5195
+
+GET {{CleverShop_Api_HostAddress}}/health
+Accept: application/json
+
+###
+
+GET {{CleverShop_Api_HostAddress}}/hello
+Accept: application/json
