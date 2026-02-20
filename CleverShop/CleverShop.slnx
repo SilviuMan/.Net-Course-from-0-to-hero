@@ -1,3 +1,8 @@
 <Solution>
+  <Folder Name="/tests/">
+    <Project Path="CleverShop.Core.Tests/CleverShop.Core.Tests.csproj" Id="be2b1fc2-9417-4ecd-ac7e-705c0b44b63c" />
+  </Folder>
   <Project Path="CleverShop.Api/CleverShop.Api.csproj" />
+  <Project Path="CleverShop.Core/CleverShop.Core.csproj" Id="1125923e-bde0-45e4-a9c6-20580db15a60" />
+  <Project Path="CleverShop.Playground/CleverShop.Playground.csproj" Id="e6a53fea-90ea-47d9-986f-3a37543e6a4a" />
 </Solution>
